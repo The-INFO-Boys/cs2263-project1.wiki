@@ -71,4 +71,6 @@
 
 ## Use Case Diagram
 
+![Use Case Diagram](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/UseCaseDiagram.png)
+
 ![Use Case Diagram](Images/UseCaseDiagram.png "Use Case Diagram")
