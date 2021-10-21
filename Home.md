@@ -104,3 +104,7 @@ Each group member will be responsible in ensuring the other groups' member fulfi
 ## Use Case Diagram
 
 ![Use Case Diagram](Images/UseCaseDiagram.png "Use Case Diagram")
+
+## Conceptual Design
+
+![Class Diagram](Images/ClassDiagram.png "Use Case Diagram")
