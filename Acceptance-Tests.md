@@ -18,16 +18,16 @@
 **THEN**: Merge the active hotels
 
 **GIVEN**: The player has six tiles  
-**WHEN**: The player plays a tile 
-**AND**: The tile is adjacent to another tile 
+**WHEN**: The player plays a tile  
+**AND**: The tile is adjacent to another tile  
 **AND**: The adjacent tile isn't part of an active hotel  
 **BUT**:  A hotel is not available to be founded  
 **THEN**: The system prompts the user that a hotel cannot be created
 
 2. Found Hotel
 
-**GIVEN**: The player plays a tile adjacent to another tile 
-**WHEN**: The adjacent tile isn't part of an active hotel 
+**GIVEN**: The player plays a tile adjacent to another tile  
+**WHEN**: The adjacent tile isn't part of an active hotel  
 **AND**: A hotel is available to be founded  
 **THEN**: The system prompts the user to create a hotel
 
@@ -103,7 +103,7 @@
 **THEN**: The system stores the game in a file and stores it at said location
 
 **GIVEN**: The player chooses to save the game  
-**WHEN**: A file location is provided
+**WHEN**: A file location is provided  
 **BUT**: Saving is unsuccessful  
 **THEN**: The system returns an error that it could not be saved
 
