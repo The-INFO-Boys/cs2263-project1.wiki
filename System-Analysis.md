@@ -8,12 +8,10 @@
 | Actor  | System  |
 |---|---|
 | 1. Selects a tile to play  |   |
-|   |  2. The system checks for adjacent tiles. If no adjacent tile is present, continue to Step 8, if a tile is adjacent, continue to Step 3.|
-|   | 3. If the adjacent tile is not part of a hotel and a hotel is available, found a new hotel, if a hotel is not available return to step 1 with an error. If it is part of a current hotel, continue to Step 6.|
-| 4.Choose a hotel to found. |   |
-|   | 5. System creates the hotel consisting of adjacent tile and placed tile, give player 1 free share of the new hotel, continue to step 7 |
-|   | 6. If tile is adjacent to an already existing hotel, check if merge will occur, if there is no merge add tile to existing hotel.|
-|7. End tile placement phase|   |
+|   | 2. The system checks for adjacent tiles. If no adjacent tile is present, continue to Step 5, if a tile is adjacent, continue to Step 3..|
+|   | 3. If the adjacent tile is not part of a hotel, found a new hotel. If it is part of a current hotel, continue to Step 4.|
+|   | 4. If tile is adjacent to an already existing hotel, check if merge will occur, if there is no merge add tile to existing hotel. |
+| 5. End tile placement phase|   |
 
 2.Merge Hotels
 
@@ -27,13 +25,7 @@
 |   |6. System adds up the bonus for primary and secondary shareholders and split evenly to the nearest $100 to the two players tied for primary shareholder, continue to Step 9.   |
 |   |7. If a tie occurs for the secondary shareholder, the system splits the bonus for the secondary shareholder between tied players and pay the primary the normal amount, continue to Step 9, if not continue to Step 8.   |
 |   |8. System pays the primary and secondary shareholders according to bonus on the reference sheet, continue to Step 9.   |
-|9. Each Player: Hold, sell, or trade stocks of the acquired hotel.   |   |
-|10. If player chose to sell: enter number of stocks to sell   |   |
-|   |11. System gives player cash per stock they sold according to the reference sheet. If player, has no more stocks continue to step 14, if not  return to step 9   |
-|12. If player chose to trade: enter number of stocks to trade   |   |
-|   |13. if stock is available give player 1 stock per 2 stock traded, if stock is unavailable return to step 12 with error. If player, has no more stocks continue to step 14, if not return to step 9   |
-|13. If player chose to hold, continue to step 14   |   |
-|14. End Merge Phase  |   |
+|9. End Merge Phase  |   |
 
 3. Buy Stock
 
@@ -68,6 +60,26 @@
 |3. Provide a location of file|   |
 |   |4. System retrieves all objects from file and updates current game, if not successful return to step 3|
 |5. End Save Phase|   |
+
+6. Found a Hotel
+
+| Actor | System |
+|---|---|
+| 1. Choose a hotel to found.|  |
+|   |2. System creates the hotel consisting of adjacent tile and placed tile, give player 1 free share of the new hotel. |
+| 3. End Found Hotel |  |
+
+7. Handle Stocks
+
+| Actors | System |
+|---|---|
+| 1. Player chooses too: Hold, sell, or trade stocks of the acquired hotel. |  |
+| 2. If player chose to sell: enter number of stocks to sell |   |
+|   | 3. System gives player cash per stock they sold according to the reference sheet. If player, has no more stocks continue to step 7, if not return to step 1. |
+| 4. If player chose to trade: enter number of stocks to trade |   |
+|   | 5. If stocks is available give player 1 stock per 2 stock traded, if stock is unavailable return to step 4 with error. If player, has no more stocks continue to step 7, if not return to step 1. |
+| 6. If player chose to hold, continue to step 7 |   |
+| 7. End handle merge |   |
 
 ## Use Case Diagram
 
