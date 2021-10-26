@@ -9,20 +9,6 @@
 
 **GIVEN**: The player has six tiles  
 **WHEN**: The player plays a tile  
-**AND**: The tile is adjacent to another tile  
-**BUT**: The tile isn't an active hotel  
-**AND**: A hotel is available to be founded  
-**THEN**: The system prompts the user to create a hotel
-
-**GIVEN**: The player has six tiles  
-**WHEN**: The player plays a tile  
-**AND**: The tile is adjacent to another tile  
-**BUT**: The tile isn't an active hotel  
-**AND**: A hotel is not available to be founded  
-**THEN**: The system prompts the user that a hotel cannot be created
-
-**GIVEN**: The player has six tiles  
-**WHEN**: The player plays a tile  
 **AND**: The tile is adjacent to an active hotel  
 **THEN**: Add tile to active hotel chain
 
@@ -31,7 +17,21 @@
 **AND**: The tile is adjacent to two active hotels  
 **THEN**: Merge the active hotels
 
-2.Merge Hotels
+**GIVEN**: The player has six tiles  
+**WHEN**: The player plays a tile  
+**AND**: The tile is adjacent to another tile  
+**AND**: The adjacent tile isn't part of an active hotel  
+**BUT**:  A hotel is not available to be founded  
+**THEN**: The system prompts the user that a hotel cannot be created
+
+2. Found Hotel
+
+**GIVEN**: The player plays a tile adjacent to another tile  
+**WHEN**: The adjacent tile isn't part of an active hotel  
+**AND**: A hotel is available to be founded  
+**THEN**: The system prompts the user to create a hotel
+
+3. Merge Hotels
 
 **GIVEN**: A merge occurred between two hotels  
 **WHEN**: The hotels are the same size  
@@ -50,6 +50,8 @@
 **BUT**: A tie for secondary shareholder is determined  
 **THEN**: Give the primary shareholder bonus to the primary shareholder and split the secondary shareholder bonus between tied secondary shareholder players
 
+4. Handle Stock
+
 **GIVEN**: A merge occurred between two hotels  
 **WHEN**: A player has shares with acquired hotel  
 **AND**: The player chooses to sell the stocks  
@@ -65,7 +67,7 @@
 **AND**: The player chooses to hold the stocks  
 **THEN**: The player keeps the stocks they chose to keep
 
-3. Buy Stock
+5. Buy Stock
 
 **GIVEN**: The player chooses to buy stock  
 **WHEN**: A hotel is not present  
@@ -94,18 +96,18 @@
 **BUT**: The player does not have enough money to buy three stocks  
 **THEN**: They are unable to purchase the stock
 
-4. Save
+6. Save
 
 **GIVEN**: The player chooses to save the game  
 **WHEN**: A file location is provided  
 **THEN**: The system stores the game in a file and stores it at said location
 
 **GIVEN**: The player chooses to save the game  
-**WHEN**: A file location is provided
+**WHEN**: A file location is provided  
 **BUT**: Saving is unsuccessful  
 **THEN**: The system returns an error that it could not be saved
 
-5. Load
+7. Load
 
 **GIVEN**: The player chooses to load a game  
 **WHEN**: A file location is provided  
