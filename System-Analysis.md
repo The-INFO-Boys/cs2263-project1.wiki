@@ -9,7 +9,7 @@
 |---|---|
 | 1. Selects a tile to play  |   |
 |   | 2. The system checks for adjacent tiles. If no adjacent tile is present, continue to Step 5, if a tile is adjacent, continue to Step 3..|
-|   | 3. If the adjacent tile is not part of a hotel, found a new hotel. If it is part of a current hotel, continue to Step 4.|
+|   | 3. If the adjacent tile is not part of a hotel and a hotel is available, found a new hotel, if a hotel is not available return to Step 1 with an error. If it is part of a current hotel, continue to Step 4.|
 |   | 4. If tile is adjacent to an already existing hotel, check if merge will occur, if there is no merge add tile to existing hotel. |
 | 5. End tile placement phase|   |
 
