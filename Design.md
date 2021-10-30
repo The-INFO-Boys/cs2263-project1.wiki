@@ -8,7 +8,7 @@
 
 2. Merge Hotel
 
-![Merge Hotel SD](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/Merge_Hotel-SD.png)
+![Merge Hotel SD](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/Merge_Hotels-SD.png)
 
 3. Buy Stock
 
@@ -20,7 +20,7 @@
 
 5. Load Game
 
-![Load Game SD](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/Load-Game-SD.png)
+![Load Game SD](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/Load_Game-SD.png)
 
 6. Found a Hotel
 
