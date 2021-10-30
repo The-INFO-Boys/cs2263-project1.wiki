@@ -29,3 +29,7 @@
 7. Handle Stock
 
 ![Handle Stock SD](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/Handle_Stock-SD.png)
+
+## Implementation Class Diagram
+
+![Implementation Class Diagram](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/ClassImplementation.png)
