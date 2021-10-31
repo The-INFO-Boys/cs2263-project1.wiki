@@ -33,3 +33,101 @@
 ## Implementation Class Diagram
 
 ![Implementation Class Diagram](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/ClassImplementation.png)
+
+## Design Patterns
+
+![Pattern Diagram](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/PatternDiagram.png)
+
+## UI Design
+
+1. Title Screen
+
+![Title Screen](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/TitleScreen.png)
+
+2. UIDesign
+
+![UIDesign](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/UIDesign.png)
+
+3. Select a Tile to Play
+
+![Select a Tile to Play](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/PlayATileSelect.png)
+
+4. Tile Selected
+
+![Tile Selected](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/SelectedTileToPlay.png)
+
+5. Tile Place Successful
+
+![Tile Place Successful](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/PlaceSuccess-DrawNew.png)
+
+6. After Place Tile
+
+![After Place Tile](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/AfterPlaceTile.png)
+
+7. Found Hotel
+
+![Found Hotel](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/ChooseHotelToFound.png)
+
+8. Founding Hotel Unsuccessful
+
+![Founding Hotel Unsuccessful](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/FoundingHotelUnsuccessful.png)
+
+9. Founding Hotel Successful
+
+![Hotel Found Success](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/HotelFoundSuccess.png)
+
+10. Merge Hotels
+
+![Merge Hotels](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/MergeHotels-OneLarger.png)
+
+11. Merge Hotels - Same Size
+
+![Merge Same Size Hotels](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/MergedHotelsSameSize.png)
+
+12. Successfully Merged Hotels
+
+![Merge Hotel Success](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/MergeSuccess.png)
+
+13. Buy Stock
+
+![Buy Stock](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/PlayerBuyStock.png)
+
+14. Buy Stock - Enter Amount
+
+![Buy Stock - Enter Amount](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/PlayerEnteredAmountToBuy.png)
+
+15. Buy Stock - Max Stock Purchased
+
+![Buy Stock - Max Purchased](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/BuyStock-MaxStockPurchased.png)
+
+16. Buy Stock - None Available
+
+![Buy Stock - None Available](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/BuyStock-NoneAvailable.png)
+
+17. Buy Stock - Not Enough Money
+
+![Buy Stock - Not Enough Money](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/BuyStock-NotEnoughMoney.png)
+
+18. Buy Stock - Number of Shares
+
+![Buy Stock - Number of Shares](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/BuyStock-NumberOfShares.png)
+
+19. Hotel List
+
+![Hotel List](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/HotelList.png)
+
+20. Info Chart
+
+![Info Chart](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/InfoChart.png)
+
+21. Load Game
+
+![Load Game](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/LoadGame.png)
+
+22. Save Game
+
+![Save Game](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/SaveGame.png)
+
+23. Winner Declared
+
+![Winner Declared](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/WinnerDeclared.png)
