@@ -38,6 +38,10 @@
 
 ![Pattern Diagram](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/PatternDiagram.png)
 
+1. Iterator: Used to iterate through the tiles on the board whenever hotels are founded or merged
+2. Singleton: The Board is implemented as a Singleton in order to provide the game board on launch
+3. Adapter: The board is used as an adapter to implement the System interface
+
 ## UI Design
 
 1. Title Screen
