@@ -2,9 +2,6 @@
 
 ## Sequence Diagrams
 
-General Font - Verdana (not implemented in the screenshots but will be for the final product)
-
-Color Scheme - White w/ various colors (for distinction) (See following screenshots for examples)
 
 1. Play Tile
 
