@@ -2,6 +2,10 @@
 
 ## Sequence Diagrams
 
+General Font - Verdana (not implemented in the screenshots but will be for the final product)
+
+Color Scheme - White w/ various colors (for distinction) (See following screenshots for examples)
+
 1. Play Tile
 
 ![Play Tile SD](https://github.com/The-INFO-Boys/cs2263-project1/blob/main/docs/Images/Play_Tile-SD.png)
